@@ -1,1 +1,3 @@
 venv/lib/
+config.bat
+node_modules
