@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask, request
 from flask import render_template
 from sklearn import datasets
